@@ -1,1 +1,1 @@
-Welcome to the Pablo-Connect wiki!
+Welcome to the LibreConnect wiki!
