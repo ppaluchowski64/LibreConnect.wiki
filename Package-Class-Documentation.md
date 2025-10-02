@@ -1,5 +1,3 @@
-# Package Class Documentation
-
 ## Overview
 The `Package` class is a templated class designed to handle serialization and deserialization of structured data packages.  
 It supports both primitive and user-defined `Packable` types, with facilities for creating, moving, and retrieving package contents.
