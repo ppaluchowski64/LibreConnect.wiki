@@ -104,8 +104,10 @@ constexpr size_t GetObjectSerializedSize(T& object);
 **Example:**
 ```cpp
 int a = 123;
+size_t offset = 0;
 SerializeObject(a, buffer, offset);   // 4 bytes written
 int b;
+offset = 0;
 DeserializeObject(b, buffer, offset); // restores 123
 ```
 
